@@ -7,6 +7,6 @@ export class ProjectsComponent {
         { name: 'ePharmacy', description: 'Team capstone application with features to register users, browse and search medicines, categorise medicines and change passwords.', stack: ['Java', 'Angular', 'Spring Boot', 'MySQL'] },
         // { name: 'Sentiment Analysis', description: 'A machine-learning project for sentiment classification. Reported model metrics: accuracy 88.47%, precision 87.52%, recall 89.86% and F1-score 88.67%.', stack: ['Python', 'Machine Learning', 'NLP'], link: 'https://github.com/sarojkrmahto/sentiment-analysis/' },
         { name: 'Sentiment Analysis', description: 'A machine-learning project for sentiment classification.', stack: ['Python', 'Machine Learning', 'NLP'], link: 'https://github.com/sarojkrmahto/sentiment-analysis/' },
-        { name: 'Data Analytics Projects', description: 'A collection of analytical case studies covering Instagram user analytics, movie analysis, hiring, loan data, operations metrics and call-volume analysis.', stack: ['Python', 'SQL', 'Pandas', 'Data Analysis'] }
+        { name: 'Data Analytics Projects', description: 'A collection of analytical case studies covering Instagram user analytics, movie analysis, hiring, loan data, operations metrics and call-volume analysis.', stack: ['Python', 'SQL', 'numpy', 'Pandas', 'matplotlib', 'Data Analysis'] }
     ];
 }
