@@ -6,7 +6,7 @@ import { Component } from '@angular/core';
 })
 export class ContactComponent {
     // Replace these placeholder values with your public contact details.
-    email = 'your.email@example.com';
+    email = 'sarojkrmahto6143@gmail.com';
     githubUrl = 'https://github.com/sarojkrmahto';
     linkedInUrl = 'https://www.linkedin.com/in/saroj-kumar-mahto/';
 }
