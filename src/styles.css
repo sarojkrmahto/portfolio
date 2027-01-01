@@ -1,1 +1,99 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root, [data-bs-theme='dark'] {
+    color-scheme: dark;
+    --portfolio-bg: #101827;
+    --portfolio-text: #f1f5f9;
+    --portfolio-accent: #ff638e;
+    --portfolio-muted: #b4c2d4;
+    --portfolio-heading: #f8fafc;
+    --portfolio-copy: #a9b8c9;
+    --portfolio-subtle: #91a4b9;
+    --portfolio-card: #0e1e30;
+    --portfolio-surface: #102136;
+    --portfolio-border: #24415a;
+    --portfolio-divider: #1b2c40;
+    --portfolio-highlight: #ff9bb5;
+    --portfolio-tag-bg: #142d43;
+    --portfolio-tag-text: #a9dcf8;
+    --portfolio-nav: #101827;
+    --portfolio-footer: #091321;
+    --portfolio-contact: linear-gradient(120deg, #10263b, #0e1e30);
+    --portfolio-on-accent: #101827;
+    --portfolio-accent-hover: #ff8bac;
+    --portfolio-float-bg: #14283c;
+    --portfolio-float-border: #2d4c68;
+    --portfolio-float-text: #ccecff;
+    --portfolio-art-glow: #0ea5e933;
+    --portfolio-art-accent: #ff638e;
+    --portfolio-orbit: #ff638e33;
+    --portfolio-orbit-secondary: #a78bfa33;
+}
+
+[data-bs-theme='light'] {
+    color-scheme: light;
+    --portfolio-bg: #f8f9fd;
+    --portfolio-text: #202b40;
+    --portfolio-accent: #b51d55;
+    --portfolio-muted: #45556b;
+    --portfolio-heading: #162238;
+    --portfolio-copy: #384960;
+    --portfolio-subtle: #53657b;
+    --portfolio-card: #ffffff;
+    --portfolio-surface: #edf2fa;
+    --portfolio-border: #c6d3e3;
+    --portfolio-divider: #d9e1ed;
+    --portfolio-highlight: #a5194d;
+    --portfolio-tag-bg: #e6edf8;
+    --portfolio-tag-text: #24476b;
+    --portfolio-nav: #ffffff;
+    --portfolio-footer: #eaf0f9;
+    --portfolio-contact: linear-gradient(120deg, #edf2fa, #ffffff);
+    --portfolio-on-accent: #ffffff;
+    --portfolio-accent-hover: #941644;
+    --portfolio-float-bg: #fff1f6;
+    --portfolio-float-border: #e6b5c9;
+    --portfolio-float-text: #8b1945;
+    --portfolio-art-glow: #b51d5526;
+    --portfolio-art-accent: #ff83a8;
+    --portfolio-orbit: #b51d5540;
+    --portfolio-orbit-secondary: #7656b64d;
+}
+
+[data-bs-theme='light'] .btn-outline-light {
+    --bs-btn-color: #344760;
+    --bs-btn-border-color: #73859b;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #344760;
+    --bs-btn-hover-border-color: #344760;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    --bs-body-bg: var(--portfolio-bg);
+    --bs-body-color: var(--portfolio-text);
+    margin: 0;
+    background: var(--portfolio-bg);
+    color: var(--portfolio-text);
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+.section-wrap {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding: 80px max(7vw, 24px);
+}
+
+app-home, app-about, app-experience, app-education, app-projects, app-skills, app-contact {
+    display: block;
+    scroll-margin-top: 72px;
+}
+
+:focus-visible {
+    outline: 2px solid var(--portfolio-accent);
+    outline-offset: 3px;
+}

@@ -1,0 +1,34 @@
+:host {
+    display: block;
+}
+
+main {
+    overflow: hidden;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px max(7vw, 24px);
+    background: var(--portfolio-footer);
+    color: var(--portfolio-copy);
+    font-size: .9rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer a {
+    color: var(--portfolio-highlight);
+    text-decoration: none;
+}
+
+@media (max-width:600px) {
+    .site-footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}

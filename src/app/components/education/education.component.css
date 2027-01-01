@@ -1,0 +1,53 @@
+.section {
+    border-top: 1px solid var(--portfolio-divider);
+}
+
+.eyebrow {
+    color: var(--portfolio-accent);
+    letter-spacing: 3px;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.section-title {
+    color: var(--portfolio-heading);
+    font-size: clamp(2.2rem, 5vw, 3.3rem);
+    margin: 12px 0 35px;
+}
+
+.edu-card {
+    padding: 25px;
+    background: var(--portfolio-card);
+    border: 1px solid var(--portfolio-border);
+    border-radius: 10px;
+}
+
+.year {
+    color: var(--portfolio-accent);
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.edu-card h3 {
+    color: var(--portfolio-heading);
+    margin: 18px 0 8px;
+}
+
+.edu-card p {
+    color: var(--portfolio-copy);
+    line-height: 1.5;
+}
+
+.edu-card .place {
+    color: var(--portfolio-copy);
+}
+
+.edu-card strong {
+    color: var(--portfolio-highlight);
+}
+
+@media(max-width:760px) {
+    .edu-list {
+        grid-template-columns: 1fr;
+    }
+}

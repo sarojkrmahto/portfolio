@@ -1,0 +1,76 @@
+.section {
+    border-top: 1px solid var(--portfolio-divider);
+}
+
+.eyebrow {
+    color: var(--portfolio-accent);
+    letter-spacing: 3px;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.section-title {
+    color: var(--portfolio-heading);
+    font-size: clamp(2.2rem, 5vw, 3.3rem);
+    margin: 12px 0 35px;
+}
+
+.timeline-card {
+    max-width: 850px;
+    padding: 30px;
+    border: 1px solid var(--portfolio-border);
+    border-left: 3px solid var(--portfolio-accent);
+    border-radius: 10px;
+    background: var(--portfolio-card);
+}
+
+.topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: start;
+}
+
+h3 {
+    color: var(--portfolio-heading);
+    font-size: 1.35rem;
+    margin: 0 0 7px;
+}
+
+.company {
+    color: var(--portfolio-highlight);
+    margin: 0;
+}
+
+.period,
+.note {
+    color: var(--portfolio-subtle);
+    font-size: .85rem;
+}
+
+.body-copy,
+li {
+    color: var(--portfolio-copy);
+    line-height: 1.8;
+}
+
+.timeline-card ul {
+    padding-left: 20px;
+}
+
+.note {
+    display: inline-block;
+    border: 1px solid var(--portfolio-border);
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+@media(max-width:600px) {
+    .topline {
+        flex-direction: column;
+    }
+
+    .timeline-card {
+        padding: 22px;
+    }
+}

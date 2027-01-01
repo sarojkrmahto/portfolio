@@ -1,0 +1,11 @@
+<section class="section-wrap section">
+    <p class="eyebrow">WHAT I WORK WITH</p>
+    <h2 class="section-title">Skills & Technologies</h2>
+    <div class="skill-grid row g-4">
+        <div class="col-md-6" *ngFor="let group of groups">
+        <article class="skill-card card h-100">
+            <h3>{{ group.title }}</h3>
+            <div class="tags"><span *ngFor="let skill of group.items">{{ skill }}</span></div>
+        </article></div>
+    </div>
+</section>
